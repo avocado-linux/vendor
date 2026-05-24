@@ -134,3 +134,43 @@
 	path = meta-intel
 	url = git@github.com:avocado-linux/vendor-meta-intel.git
 	upstream = https://git.yoctoproject.org/meta-intel
+[submodule "meta-deepx-m1"]
+	path = meta-deepx-m1
+	url = git@github.com:avocado-linux/vendor-meta-deepx-m1.git
+	upstream = https://github.com/DEEPX-AI/meta-deepx-m1
+[submodule "meta-grinn-astra"]
+	path = meta-grinn-astra
+	url = git@github.com:avocado-linux/vendor-meta-grinn-astra.git
+	upstream = https://github.com/grinn-global/meta-grinn-astra.git
+[submodule "meta-synaptics"]
+	path = meta-synaptics
+	url = git@github.com:avocado-linux/vendor-meta-synaptics.git
+	upstream = https://github.com/synaptics-astra/meta-synaptics
+[submodule "meta-alif"]
+	path = meta-alif
+	url = git@github.com:avocado-linux/vendor-meta-alif.git
+	upstream = https://github.com/alifsemi/meta-alif.git
+[submodule "meta-alif-ensemble"]
+	path = meta-alif-ensemble
+	url = git@github.com:avocado-linux/vendor-meta-alif-ensemble.git
+	upstream = https://github.com/alifsemi/meta-alif-ensemble.git
+[submodule "meta-qcom"]
+	path = meta-qcom
+	url = git@github.com:avocado-linux/vendor-meta-qcom.git
+	upstream = https://github.com/qualcomm-linux/meta-qcom.git
+[submodule "meta-qcom-hwe"]
+	path = meta-qcom-hwe
+	url = git@github.com:avocado-linux/vendor-meta-qcom-hwe.git
+	upstream = https://github.com/qualcomm-linux/meta-qcom-hwe.git
+[submodule "meta-qcom-distro"]
+	path = meta-qcom-distro
+	url = git@github.com:avocado-linux/vendor-meta-qcom-distro.git
+	upstream = https://github.com/qualcomm-linux/meta-qcom-distro.git
+[submodule "meta-renesas"]
+	path = meta-renesas
+	url = git@github.com:avocado-linux/vendor-meta-renesas.git
+	upstream = https://github.com/renesas-rz/meta-renesas.git
+[submodule "meta-solidrun-arm-rzg2lc"]
+	path = meta-solidrun-arm-rzg2lc
+	url = git@github.com:avocado-linux/vendor-meta-solidrun-arm-rzg2lc.git
+	upstream = https://github.com/solidrun/meta-solidrun-arm-rzg2lc.git

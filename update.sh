@@ -118,7 +118,7 @@ REQUESTED_SUBMODULES=()
 
 for arg in "$@"; do
   case "$arg" in
-    --force)
+    -f|--force)
       FORCE_PUSH=1
       ;;
     *)
