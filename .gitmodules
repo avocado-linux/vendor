@@ -174,3 +174,19 @@
 	path = meta-solidrun-arm-rzg2lc
 	url = git@github.com:avocado-linux/vendor-meta-solidrun-arm-rzg2lc.git
 	upstream = https://github.com/solidrun/meta-solidrun-arm-rzg2lc.git
+[submodule "meta-bsp-imx8mp"]
+	path = meta-bsp-imx8mp
+	url = git@github.com:avocado-linux/vendor-meta-bsp-imx8mp.git
+	upstream = ssh://git@github.com/compulab-yokneam/meta-bsp-imx8mp.git
+[submodule "rzv2n_drp-ai_driver"]
+	path = rzv2n_drp-ai_driver
+	url = git@github.com:avocado-linux/vendor-rzv2n_drp-ai_driver.git
+	upstream = https://github.com/renesas-rz/rzv2n_drp-ai_driver
+[submodule "meta-variscite-bsp-common"]
+	path = meta-variscite-bsp-common
+	url = git@github.com:avocado-linux/vendor-meta-variscite-bsp-common.git
+	upstream = https://github.com/varigit/meta-variscite-bsp-common.git
+[submodule "meta-variscite-bsp-imx"]
+	path = meta-variscite-bsp-imx
+	url = git@github.com:avocado-linux/vendor-meta-variscite-bsp-imx.git
+	upstream = https://github.com/varigit/meta-variscite-bsp-imx.git
