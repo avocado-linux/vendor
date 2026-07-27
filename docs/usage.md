@@ -24,7 +24,7 @@ created manually.
 ## Update
 
 Update all or some vendored repositories by pulling from upstream and pushing to origin. Note the
-pull will update your local submodules and the push will update the remote upstream.
+pull will update your local submodules and the push will update the origin remote.
 
 ```bash
 # Update all vendored repositories.
@@ -33,3 +33,23 @@ pull will update your local submodules and the push will update the remote upstr
 # Update some vendored repositories.
 ./update.sh submodule-one submodule-n
 ```
+
+Each submodule is mirrored branch-for-branch from `upstream`, then any `<base>-avocado` patch
+branch is rebased onto `upstream/<base>` and force-pushed. Submodule `HEAD` is restored when
+done, so updating does not churn the superproject's gitlinks.
+
+### Flags
+
+| Flag | Effect |
+| --- | --- |
+| `-f`, `--force` | Force-push the upstream-tracking branches. Needed whenever upstream rewrites a branch (`*-next` branches routinely do), otherwise those pushes are rejected. |
+| `--prune-origin` | Also delete branches from the origin mirror once upstream deletes them. |
+| `--no-prune` | Keep local branches that upstream has deleted. |
+
+Pruning only ever removes a branch whose tip is still reachable from some upstream ref, so no
+commits are lost. A branch that upstream deleted but which carries unique commits — upstream WIP,
+or anything Avocado authored — is reported as retained and left alone. `<base>-avocado` patch
+branches are never pruned.
+
+A dirty submodule worktree is reported and skipped rather than reset, and one failing submodule
+no longer aborts the rest of the run.

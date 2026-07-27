@@ -45,7 +45,7 @@
 [submodule "meta-rockchip"]
 	path = meta-rockchip
 	url = ssh://git@github.com/avocado-linux/vendor-meta-rockchip.git
-	upstream = ssh://git@github.com/JeffyCN/meta-rockchip.git
+	upstream = https://git.yoctoproject.org/meta-rockchip
 [submodule "meta-security"]
 	path = meta-security
 	url = ssh://git@github.com/avocado-linux/vendor-meta-security.git
